@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/I'm-Chinese%20bro-blue" alt="YINB">
-  <img src="https://img.shields.io/badge/Whale-Universe-4a90d9" alt="Orca!">
+  <img src="https://img.shields.io/badge/Orca-Universe-4a90d9" alt="Orca!">
   <img src="https://img.shields.io/badge/Solo-Developer-orange" alt="Solo Developer">
 </p>
 
