@@ -17,13 +17,3 @@
 ---
 
 **For more details, please visit my Bilibili account.**（Although it doesn't have much value either.）
-
----
-  
-
-### Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dgerte23&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dgerte23&layout=compact&theme=tokyonight" alt="Top Languages" height="165">
-</p>
