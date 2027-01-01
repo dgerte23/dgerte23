@@ -13,7 +13,9 @@
 - **I'm Chinese bro.**
 - Pure independent developer
 - BiliBili：[space.bilibili.com/1667555190](https://space.bilibili.com/1667555190)
-- My code is very poor. Sometimes I even use AI!
+- My code is very poor. Sometimes I even use AI.
 ---
 
 **For more details, please visit my Bilibili account.**（Although it doesn't have much value either.）
+
+**Happy 2027 year!**
